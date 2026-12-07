@@ -23,7 +23,7 @@
     "test:watch": "npm test -- --watch"
   },
   "dependencies": {
-    "@enke.dev/lit-utils": "0.7.1"
+    "@enke.dev/lit-utils": "0.7.2"
   },
   "peerDependencies": {
     "element-internals-polyfill": "^3",
@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@awmottaz/prettier-plugin-void-html": "2.3.0",
-    "@enke.dev/lint": "0.13.22",
+    "@enke.dev/lint": "0.14.2",
     "@esm-bundle/chai": "4.3.4-fix.0",
     "@lit-labs/testing": "0.2.8",
     "@lit/reactive-element": "2.1.2",
@@ -44,7 +44,7 @@
     "@tsconfig/strictest": "2.0.9",
     "@types/lodash-es": "4.17.12",
     "@types/mocha": "10.0.10",
-    "@types/node": "26.6.7",
+    "@types/node": "26.6.11",
     "@web/test-runner": "1.0.1",
     "@web/test-runner-commands": "1.1.0",
     "@web/test-runner-playwright": "1.0.2",
@@ -52,7 +52,7 @@
     "chai-a11y-axe": "1.5.0",
     "cross-env": "10.1.0",
     "element-internals-polyfill": "3.0.2",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "eslint-formatter-junit": "9.0.1",
     "jiti": "2.7.0",
     "lit": "3.3.3",
@@ -64,6 +64,6 @@
     "tslib": "2.9.1",
     "tsx": "4.23.15",
     "typescript": "6.0.3",
-    "vite": "8.3.8"
+    "vite": "8.4.0"
   }
 }
