@@ -14,7 +14,7 @@ jobs:
       contents: write # push the update branch
       pull-requests: write # open the PR
     steps:
-      - uses: enke-dev/bumper@c2312e6ee7d683839ae7a731d174329763614156 # 0.22.0
+      - uses: enke-dev/bumper@91ea06b1717916f6582a53043d434d7445db0985 # 0.22.1
         with:
           skip: github-actions # GITHUB_TOKEN can't push .github/workflows/ changes
           pr-labels: dependencies
