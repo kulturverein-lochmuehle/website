@@ -8,7 +8,7 @@
     "type": "git",
     "url": "https://github.com/kulturverein-lochmuehle/website.git"
   },
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "type": "module",
   "workspaces": [
     "packages/*"
@@ -25,7 +25,7 @@
     "build:editor": "bun run --filter @kvlm/editor build"
   },
   "devDependencies": {
-    "@enke.dev/logbox": "0.0.9",
+    "@enke.dev/logbox": "0.0.10",
     "eslint": "10.17.0",
     "postcss": "8.5.35",
     "postcss-import": "17.0.1",
